@@ -1,8 +1,8 @@
 {
-  "version": "26.4.0",
-  "type": "MINOR",
-  "releaseNotes": "https://github.com/langmuirsystems/lasercontrol-public/releases/tag/v26.4.0",
-  "windowsInstallerUrl": "https://github.com/langmuirsystems/lasercontrol-public/releases/download/v26.4.0/LaserControl-26.4.0.msi",
-  "macInstallerUrl": "https://github.com/langmuirsystems/lasercontrol-public/releases/download/v26.4.0/LaserControl-26.4.0.pkg",
-  "linuxInstallerUrl": "https://github.com/langmuirsystems/lasercontrol-public/releases/download/v26.4.0/lasercontrol_26.4.0_amd64.deb"
+  "version": "26.4.1",
+  "type": "PATCH",
+  "releaseNotes": "https://github.com/langmuirsystems/lasercontrol-public/releases/tag/v26.4.1",
+  "windowsInstallerUrl": "https://github.com/langmuirsystems/lasercontrol-public/releases/download/v26.4.1/LaserControl-26.4.1.msi",
+  "macInstallerUrl": "https://github.com/langmuirsystems/lasercontrol-public/releases/download/v26.4.1/LaserControl-26.4.1.pkg",
+  "linuxInstallerUrl": "https://github.com/langmuirsystems/lasercontrol-public/releases/download/v26.4.1/lasercontrol_26.4.1_amd64.deb"
 }
